@@ -28,3 +28,11 @@ const item = {
     "Milan" : undefined
 }
 console.log(item["subh"])
+
+let sudentname = "Rahul";
+let studentAge = 21;
+let passed = true;
+
+console.log(typeof studentname);
+console.log(typeof studentAge);
+console.log(typeof passed);
