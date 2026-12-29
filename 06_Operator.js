@@ -32,4 +32,10 @@ console.log(com1 != com2)
 console.log(com1 === com2)
 console.log(com1 !== com2)
 
-//
+//logical operator
+// && || !
+let x = 5;
+let y = 6;
+console.log(x<y && x ==5)
+console.log(x>y || x == 5)
+console.log(!false)
